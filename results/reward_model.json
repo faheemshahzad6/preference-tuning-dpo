@@ -1,0 +1,121 @@
+{
+  "base_model": "answerdotai/ModernBERT-base",
+  "base_revision": "8949b909ec900327062f0ebf497f51aef5e6f0c8",
+  "train_pairs": 4000,
+  "val_pairs": 500,
+  "test_pairs": 2329,
+  "hyperparameters": {
+    "batch_pairs": 8,
+    "learning_rate": 3e-05,
+    "epochs": 1,
+    "warmup_share": 0.05,
+    "max_tokens": 256,
+    "truncation": "left (keeps the answer)",
+    "precision": "float32",
+    "seed": 1234
+  },
+  "val_accuracy_before_training": 0.532,
+  "val_accuracy_after_training": 0.664,
+  "test_accuracy": 0.6560755689136969,
+  "test_accuracy_ci95": [
+    0.6367539716616574,
+    0.6758265349935595
+  ],
+  "loss_log": [
+    {
+      "step": 25,
+      "loss": 0.7269
+    },
+    {
+      "step": 50,
+      "loss": 0.7107
+    },
+    {
+      "step": 75,
+      "loss": 0.6416
+    },
+    {
+      "step": 100,
+      "loss": 0.615
+    },
+    {
+      "step": 125,
+      "loss": 0.7054
+    },
+    {
+      "step": 150,
+      "loss": 0.4123
+    },
+    {
+      "step": 175,
+      "loss": 0.8528
+    },
+    {
+      "step": 200,
+      "loss": 0.7695
+    },
+    {
+      "step": 225,
+      "loss": 0.7145
+    },
+    {
+      "step": 250,
+      "loss": 0.7253
+    },
+    {
+      "step": 275,
+      "loss": 0.7532
+    },
+    {
+      "step": 300,
+      "loss": 0.9045
+    },
+    {
+      "step": 325,
+      "loss": 0.537
+    },
+    {
+      "step": 350,
+      "loss": 0.8153
+    },
+    {
+      "step": 375,
+      "loss": 0.5981
+    },
+    {
+      "step": 400,
+      "loss": 0.6753
+    },
+    {
+      "step": 425,
+      "loss": 0.5819
+    },
+    {
+      "step": 450,
+      "loss": 0.6578
+    },
+    {
+      "step": 475,
+      "loss": 0.7086
+    },
+    {
+      "step": 500,
+      "loss": 0.5707
+    }
+  ],
+  "timings": {
+    "train_seconds": 1253.2,
+    "test_scoring_seconds": 191.0
+  },
+  "memory": {
+    "peak_mps_driver_gb": 11.98,
+    "peak_process_rss_gb": 1.29
+  },
+  "machine": {
+    "chip": "Apple M3 Max",
+    "os": "macOS-27.2.1-arm64-arm-64bit",
+    "python": "3.12.16",
+    "torch": "2.15.0",
+    "device": "mps"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "dataset": "Anthropic/hh-rlhf/helpful-base",
+  "revision": "09be8c5bbc57cb3887f3a9732ad6aa7ec602a1fa",
+  "seed": 1234,
+  "official_train_rows": 43835,
+  "official_test_rows": 2354,
+  "train_rows_dropped_unparseable_or_identical": 301,
+  "test_rows_dropped_unparseable_or_identical": 21,
+  "test_pairs_dropped_prompt_also_in_train": 4,
+  "split_sizes_pairs": {
+    "rm_train": 4000,
+    "rm_val": 500,
+    "dpo_train": 800,
+    "dpo_val": 200,
+    "rm_test": 2329,
+    "dpo_margin_eval": 500,
+    "gen_prompts": 100
+  },
+  "dpo_token_limits": {
+    "max_prompt_tokens": 256,
+    "max_total_tokens": 384
+  },
+  "dpo_train_answer_chars": {
+    "mean_chosen": 219.62,
+    "mean_rejected": 177.84,
+    "share_chosen_longer": 0.56
+  },
+  "seconds": 6.5
+}
