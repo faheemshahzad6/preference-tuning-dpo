@@ -90,6 +90,11 @@ def main() -> None:
                 "max_prompt_tokens": config.DPO_MAX_PROMPT_TOKENS,
                 "max_total_tokens": config.DPO_MAX_TOTAL_TOKENS,
             },
+            "dpo_train_answer_chars": {
+                "mean_chosen": sum(len(p["chosen"]) for p in dpo_train) / len(dpo_train),
+                "mean_rejected": sum(len(p["rejected"]) for p in dpo_train) / len(dpo_train),
+                "share_chosen_longer": sum(len(p["chosen"]) > len(p["rejected"]) for p in dpo_train) / len(dpo_train),
+            },
             "seconds": round(time.perf_counter() - start, 1),
         },
     )

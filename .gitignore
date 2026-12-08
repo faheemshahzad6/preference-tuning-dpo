@@ -11,4 +11,4 @@ checkpoints/
 wandb/
 .DS_Store
 smoke/
-runs.log
+runs*.log

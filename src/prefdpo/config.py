@@ -67,7 +67,7 @@ def adapter_dir() -> Path:
 
 # Token budgets. The reward model keeps the last RM_MAX_TOKENS tokens; DPO pairs longer than the
 # DPO limits are dropped, never truncated, so no answer is cut.
-RM_MAX_TOKENS = 384
+RM_MAX_TOKENS = 256
 DPO_MAX_PROMPT_TOKENS = 256
 DPO_MAX_TOTAL_TOKENS = 384
 GEN_MAX_NEW_TOKENS = 192
