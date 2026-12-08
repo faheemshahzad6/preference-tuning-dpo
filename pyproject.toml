@@ -1,0 +1,37 @@
+[project]
+name = "preference-tuning-dpo"
+version = "0.1.0"
+description = "Preference tuning on a laptop: a pairwise reward model and DPO on a small open-weight model, with held-out evaluation."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "accelerate==1.16.0",
+    "datasets==5.2.0",
+    "peft==0.22.0",
+    "torch==2.15.0",
+    "transformers==5.27.0",
+    "trl==1.19.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest==9.2.0",
+    "ruff==0.17.6",
+]
+
+[build-system]
+requires = ["uv_build>=0.13,<0.14"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "prefdpo"
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

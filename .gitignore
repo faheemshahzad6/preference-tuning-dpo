@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+data/
+runs/
+checkpoints/
+*.safetensors
+!adapters/**/*.safetensors
+wandb/
+.DS_Store
+smoke/
+runs.log
