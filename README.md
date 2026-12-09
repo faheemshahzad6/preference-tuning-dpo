@@ -1,5 +1,7 @@
 # Preference tuning with DPO and a pairwise reward model
 
+Built and measured by [Coreferent](https://www.coreferent.com): what a small reward model and DPO learn from human preference pairs, and where a length bias creeps in. Write-up: [coreferent.com/work/preference-tuning-dpo](https://www.coreferent.com/work/preference-tuning-dpo). Every result we have measured: [coreferent.com/results](https://www.coreferent.com/results).
+
 This repository shows preference tuning, the practical form of RLHF, at laptop scale and with every number
 measured by the code here. It has two parts. First, a small encoder (ModernBERT-base) learns from human
 preference pairs in Anthropic's hh-rlhf data to predict which of two answers people chose. Second, a small
